@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Rate your favourite HallBite mess dishes.">
+
+    <title>Food-O-Meter | HallBite</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/food-meter.css">
+
+    <script src="js/script.js" defer></script>
+    <script src="js/food-meter.js" defer></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                Hall<span>Bite</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="menu.html">Mess Menu</a></li>
+                <li><a href="food-meter.html">Food-O-Meter</a></li>
+                <li><a href="community.html">Community</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="#" class="login-btn">Login</a>
+
+                <button class="menu-toggle" id="menu-toggle"
+                    aria-label="Open navigation menu">
+                    ☰
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="meter-hero">
+            <p class="section-label">YOUR OPINION MATTERS</p>
+            <h1>Food-O-Meter ⭐</h1>
+            <p>
+                Rate the dishes served in your mess.
+                Your ratings help everyone discover student favourites.
+            </p>
+        </section>
+
+        <section class="rating-section">
+
+            <div class="section-heading">
+                <p class="section-label">SHARE YOUR EXPERIENCE</p>
+                <h2>Rate Today's Food</h2>
+            </div>
+
+            <div class="rating-form">
+
+                <label for="dish-select">Select a dish</label>
+
+                <select id="dish-select">
+                    <option value="">Choose a dish</option>
+                </select>
+
+                <label>Give your rating</label>
+
+                <div class="star-rating" id="star-rating">
+                    <button type="button" data-rating="1" aria-label="1 star">☆</button>
+                    <button type="button" data-rating="2" aria-label="2 stars">☆</button>
+                    <button type="button" data-rating="3" aria-label="3 stars">☆</button>
+                    <button type="button" data-rating="4" aria-label="4 stars">☆</button>
+                    <button type="button" data-rating="5" aria-label="5 stars">☆</button>
+                </div>
+
+                <p id="rating-message" aria-live="polite">
+                    Select a dish and rating.
+                </p>
+
+                <button type="button" id="submit-rating" class="primary-btn">
+                    Submit Rating
+                </button>
+
+            </div>
+
+        </section>
+
+        <section class="results-section">
+
+            <div class="section-heading">
+                <p class="section-label">STUDENT FAVOURITES</p>
+                <h2>Dish Ratings</h2>
+            </div>
+
+            <div id="rating-results" class="rating-results">
+                <p>Ratings will appear here.</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <h2>HallBite</h2>
+        <p>Your Mess, Your Voice, Your Choice.</p>
+        <p>&copy; 2026 HallBite. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="HallBite administrator dashboard.">
+
+    <title>Admin Dashboard | HallBite</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/admin.css">
+
+    <script src="js/script.js" defer></script>
+    <script src="js/admin.js" defer></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                Hall<span>Bite</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Student Website</a></li>
+                <li><a href="admin.html">Dashboard</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="menu-toggle" id="menu-toggle"
+                    aria-label="Open navigation menu">
+                    ☰
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="admin-container">
+
+        <section class="admin-hero">
+            <p class="section-label">HALLBITE MANAGEMENT</p>
+            <h1>Admin Dashboard</h1>
+            <p>Manage your mess menu and student feedback.</p>
+        </section>
+
+        <section class="dashboard-section">
+            <h2>Dashboard Overview</h2>
+
+            <div class="dashboard-stats" id="dashboard-stats">
+                <div class="stat-card">
+                    <h3>Total Dishes</h3>
+                    <p id="total-dishes">0</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Total Ratings</h3>
+                    <p id="total-ratings">0</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Total Feedback</h3>
+                    <p id="total-feedback">0</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Pending Feedback</h3>
+                    <p id="pending-feedback">0</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="admin-section">
+            <h2>Menu Management</h2>
+            <p>Add, edit, and manage your weekly food menu.</p>
+<div class="menu-management-form">
+
+    <h3>Add a New Dish</h3>
+
+    <label for="menu-day">Select Day</label>
+    <select id="menu-day">
+        <option value="Monday">Monday</option>
+        <option value="Tuesday">Tuesday</option>
+        <option value="Wednesday">Wednesday</option>
+        <option value="Thursday">Thursday</option>
+        <option value="Friday">Friday</option>
+        <option value="Saturday">Saturday</option>
+        <option value="Sunday">Sunday</option>
+    </select>
+
+    <label for="menu-meal">Select Meal</label>
+    <select id="menu-meal">
+        <option value="Breakfast">Breakfast</option>
+        <option value="Lunch">Lunch</option>
+        <option value="Snacks">Snacks</option>
+        <option value="Dinner">Dinner</option>
+    </select>
+
+    <label for="menu-food-type">Food Type</label>
+    <select id="menu-food-type">
+        <option value="veg">Vegetarian</option>
+        <option value="non-veg">Non-Vegetarian</option>
+    </select>
+
+    <label for="menu-dish-name">Dish Name</label>
+    <input
+        type="text"
+        id="menu-dish-name"
+        placeholder="Enter dish name"
+    >
+
+    <button type="button" id="add-menu-dish">
+        Add Dish
+    </button>
+
+    <p id="menu-message" aria-live="polite"></p>
+
+</div>
+            <div id="admin-menu-list"></div>
+        </section>
+
+        <section class="admin-section">
+            <h2>Feedback Management</h2>
+            <p>Review student feedback and update its status.</p>
+
+            <div id="admin-feedback-list"></div>
+        </section>
+
+        <section class="admin-section">
+            <h2>Poll Management</h2>
+            <p>View student voting results.</p>
+
+            <div id="admin-poll-results"></div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <h2>HallBite</h2>
+        <p>Your Mess, Your Voice, Your Choice.</p>
+        <p>&copy; 2026 HallBite. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

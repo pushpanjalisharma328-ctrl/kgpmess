@@ -1,0 +1,266 @@
+/* Admin Dashboard */
+.admin-container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+.admin-hero {
+    text-align: center;
+    padding: 50px 20px;
+    background: #f0f5ff;
+    border-radius: 12px;
+}
+
+.admin-hero h1 {
+    color: #1e3a8a;
+    font-size: 2.5rem;
+    margin: 15px 0;
+}
+
+.admin-hero p {
+    color: #64748b;
+}
+
+/* Dashboard Sections */
+.dashboard-section,
+.admin-section {
+    margin: 45px 0;
+}
+
+.dashboard-section h2,
+.admin-section h2 {
+    color: #1e293b;
+    margin-bottom: 20px;
+}
+
+.admin-section > p {
+    color: #64748b;
+    margin-bottom: 20px;
+}
+
+/* Statistics Cards */
+.dashboard-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.stat-card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+    text-align: center;
+}
+
+.stat-card h3 {
+    color: #64748b;
+    font-size: 1rem;
+}
+
+.stat-card p {
+    color: #2563eb;
+    font-size: 2rem;
+    font-weight: 700;
+    margin-top: 12px;
+}
+
+/* Admin Content Cards */
+#admin-menu-list,
+#admin-feedback-list,
+#admin-poll-results {
+    display: grid;
+    gap: 18px;
+}
+
+.admin-card {
+    background: #fff;
+    padding: 22px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.admin-card h3 {
+    color: #1e293b;
+    margin-bottom: 12px;
+}
+
+.admin-card p {
+    color: #64748b;
+    line-height: 1.6;
+    margin: 8px 0;
+}
+
+/* Admin Buttons */
+.admin-btn {
+    padding: 10px 16px;
+    margin: 8px 8px 0 0;
+    border: none;
+    border-radius: 7px;
+    background: #2563eb;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.admin-btn:hover {
+    background: #1d4ed8;
+}
+
+.admin-btn.delete-btn {
+    background: #dc2626;
+}
+
+.admin-btn.delete-btn:hover {
+    background: #b91c1c;
+}
+
+/* Status Labels */
+.status-label {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 20px;
+    background: #fef3c7;
+    color: #92400e;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .admin-container {
+        padding: 20px 15px;
+    }
+
+    .admin-hero {
+        padding: 35px 15px;
+    }
+
+    .admin-hero h1 {
+        font-size: 2rem;
+    }
+
+    .dashboard-stats {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .stat-card {
+        padding: 18px 10px;
+    }
+
+    .stat-card p {
+        font-size: 1.6rem;
+    }
+} /* ==========================================
+   MENU MANAGEMENT FORM
+========================================== */
+
+.menu-management-form {
+    background: #ffffff;
+    padding: 25px;
+    margin: 25px 0;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.menu-management-form h3 {
+    color: #1e3a8a;
+    margin-bottom: 20px;
+    font-size: 1.4rem;
+}
+
+.menu-management-form label {
+    display: block;
+    color: #334155;
+    font-weight: 600;
+    margin: 15px 0 7px;
+}
+
+.menu-management-form select,
+.menu-management-form input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-size: 1rem;
+    background: #ffffff;
+    color: #1e293b;
+}
+
+.menu-management-form select:focus,
+.menu-management-form input:focus {
+    outline: 2px solid #93c5fd;
+    border-color: #2563eb;
+}
+
+#add-menu-dish {
+    margin-top: 20px;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 7px;
+    background: #2563eb;
+    color: #ffffff;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#add-menu-dish:hover {
+    background: #1d4ed8;
+}
+
+#menu-message {
+    margin-top: 12px;
+    color: #15803d;
+    font-weight: 600;
+}
+
+/* ==========================================
+   EDIT AND DELETE DISH BUTTONS
+========================================== */
+
+.edit-dish-btn,
+.delete-dish-btn {
+    padding: 9px 16px;
+    margin: 8px 8px 0 0;
+    border: none;
+    border-radius: 6px;
+    color: #ffffff;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.edit-dish-btn {
+    background: #2563eb;
+}
+
+.edit-dish-btn:hover {
+    background: #1d4ed8;
+}
+
+.delete-dish-btn {
+    background: #dc2626;
+}
+
+.delete-dish-btn:hover {
+    background: #b91c1c;
+}
+
+/* ==========================================
+   MOBILE RESPONSIVENESS
+========================================== */
+
+@media (max-width: 600px) {
+    .menu-management-form {
+        padding: 18px;
+    }
+
+    .edit-dish-btn,
+    .delete-dish-btn {
+        padding: 9px 12px;
+    }
+}
